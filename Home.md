@@ -13,11 +13,19 @@ Brief Description
 * The Ooze
 
 ### Ships
+* Sputnik I
 * The Flying Saucer
 * The Rocket
 * The Starfighter
 * The Thunderbird
 * The Plymouth
+
+### Locations
+* The Star View Drive In Theater
+* Griffith Observatory
+* Bronson Cave
+* Area 19
+
 
 # **Geochron**
 ![](https://www.fourmilab.ch/cgi-bin/Earth?img=NASAmMM-l.evif&imgsize=500&dynimg=y&gamma=1.32&opt=-p&lat=&lon=&alt=&tle=&date=0&utc=&jd=)
