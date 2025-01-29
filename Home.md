@@ -16,8 +16,8 @@ Brief Description
 * The Flying Saucer
 * The Rocket
 * The Starfighter
-*The Thunderbird
-*The Plymouth
+* The Thunderbird
+* The Plymouth
 
 # **Geochron**
 ![](https://www.fourmilab.ch/cgi-bin/Earth?img=NASAmMM-l.evif&imgsize=300&dynimg=y&gamma=1.32&opt=-p&lat=&lon=&alt=&tle=&date=0&utc=&jd=)
