@@ -1,10 +1,11 @@
 # Characters
 
-Joe Nelson
 
-Lina 
+* Lina 
 
-X-15 Pollux 
+* Joe
 
-The Ooze
+* X-15 Pollux 
+
+* The Ooze
 
