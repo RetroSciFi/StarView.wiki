@@ -1,11 +1,9 @@
 Welcome to the StarView wiki!
 
-Main Page
+# Home Page
 
 Table of Contents
-
-
 Star View Story
 Brief Description
 
-#Characters
+### Characters
