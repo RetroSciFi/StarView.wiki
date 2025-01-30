@@ -1,4 +1,4 @@
-* Radio signals into space
+# Radio signals into space
 * 1900 - first radio on Cobb Island back east
 * 1910s - early signals (radio)
 * 1922 KHJ 930AM LA
