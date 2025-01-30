@@ -31,9 +31,48 @@ Brief Description
 
 ### Locations
 * The Star View Drive In Theater
+> * Radio Tower
+> * Screen
+> * Projection Booth
+> * Radio Room
+> * The Workshop / Office/ Shed
+> * Ticket Window
+> * Star View marquee
+> * Concession Stand
+> * Parking Lot
 * Griffith Observatory
 * Bronson Cave
 * Area 19
+
+
+Bronson Canyon
+The Cave
+Bronson Cave
+Secret Entrance
+Decades of Saucer Storage
+
+The Observatory
+Area 19
+Hanger lift
+Silo for redstone
+Computer Room
+Control center
+Telescope
+Planetarium
+The pendulum
+
+Roswell, NM
+Gas station
+Air base
+Midnight motorway
+
+Sputnik orbit
+Warehouse for ‘crates’
+
+Quonset Hut army base style
+
+Back East
+
 
 
 # **Geochron**
