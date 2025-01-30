@@ -1,3 +1,5 @@
+
+![461737574_8277876445641267_258535872410476660_n](https://github.com/user-attachments/assets/76c0f806-6c79-478e-b065-ac391e254ef4)
 Lina is the Protagonist of Star View - The Hostess of the Drive In Theater.
 
 Her father wants her to be a movie star, and Lina would rather not be one...
