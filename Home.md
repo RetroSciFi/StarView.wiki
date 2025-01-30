@@ -17,9 +17,17 @@ Brief Description
 * Sputnik I
 * The Flying Saucer
 * The Rocket
+* Old WWII fighters
+* B-52 bomber
 * The Starfighter
+* X-15 space plane
+* Redstone
+* Boilerplate Capsule
 * The Thunderbird
 * The Plymouth
+
+
+
 
 ### Locations
 * The Star View Drive In Theater
