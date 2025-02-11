@@ -2,9 +2,12 @@ Welcome to the StarView wiki!
 
 # Home Page
 
-Table of Contents
+**Table of Contents**
 Star View Story
 Brief Description
+Characters
+Ships
+Locations
 
 ### Characters
 * [Lina Robinson](https://github.com/RetroSciFi/StarView/wiki/Lina-Robinson)
@@ -72,7 +75,7 @@ Warehouse for ‘crates’
 Quonset Hut army base style
 
 Back East
-
+Starfighter Base
 
 
 # **Geochron**
